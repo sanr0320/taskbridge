@@ -1,2 +1,7 @@
-# taskbridge
-A lightweight task management application for small teams.
+# TaskBridge
+
+A simple task management application.
+
+Version: 1.0.0
+
+Status: In development
